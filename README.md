@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Cliff 👋</h1>
-<h3 align="center">CS graduate (Dec 2026) | IT support, networking & Linux | Nairobi, Kenya</h3>
+<h3 align="center">CS major | IT support, networking & Linux | Nairobi, Kenya</h3>
 
 ---
 
