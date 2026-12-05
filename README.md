@@ -11,11 +11,13 @@ and I document what worked and what broke along the way.
 ## 🛠️ Skills
 - **Networking:** IP addressing, Subnetting, 
 - **Support:** Hardware and network troubleshooting, OS reimaging, User support, Documentation
+- **Linux:** Shell scripting
 
-## Tools
+## 🧰 Tools
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=for-the-badge&logo=tailscale&logoColor=white)
+![Packet Tracer](https://img.shields.io/badge/Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
 
 ## 🎓 Education & certifications
 - BSc Computer Science, Mama Ngina University College 
