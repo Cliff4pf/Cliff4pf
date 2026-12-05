@@ -9,7 +9,7 @@ I learn by building: homelabs, networking labs and self-hosted services,
 and I document what worked and what broke along the way.
 
 ## 🛠️ Skills
-- **Networking:** IP addressing, Subnetting, 
+- **Networking:** IP addressing, Subnetting
 - **Support:** Hardware and network troubleshooting, OS reimaging, User support, Documentation
 - **Linux:** Shell scripting
 
