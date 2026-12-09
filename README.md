@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Cliff 👋</h1>
-<h3 align="center">CS major | IT Support and Network Administration /h3>
+<h3 align="center">CS major | IT Support and Network Administration </h3>
 
 ---
 
