@@ -30,7 +30,7 @@ and I document what worked and what broke along the way.
 | Project | What it is |
 |---------|-----------|
 | [vaultwarden-selfhost](https://github.com/Cliff4pf/vaultwarden-selfhost) | Self-hosted password manager over Tailscale (Docker, Fedora) |
-| networking-labs *(in progress)* | Packet Tracer labs, increasing in complexity |
+| networking-labs *(in progress)* | Packet Tracer labs |
 
 ## 📫 Contact
 - Email: cliffmusembiii@gmail.com
