@@ -20,7 +20,7 @@ and I document what worked and what broke along the way.
 ![Packet Tracer](https://img.shields.io/badge/Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
 
 ## 🎓 Education & certifications
-- BSc Computer Science, Mama Ngina University College 
+- BSc Computer Science, Kenyatta University
 - Cisco Networking Academy: Introduction to Cybersecurity
 
 ## 💼 Experience
